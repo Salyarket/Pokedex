@@ -1,0 +1,72 @@
+### home
+GET http://localhost:3000
+
+### get pokemons
+GET http://localhost:3000/pokemon
+
+### get pokemon by id
+GET http://localhost:3000/pokemon/3
+
+### get teams
+GET http://localhost:3000/team
+
+### get types
+GET http://localhost:3000/type
+
+### get type by id
+GET http://localhost:3000/type/2
+
+### Register
+POST http://localhost:3000/user/register
+Content-Type: application/json
+
+{
+  "username": "testuser3",
+  "email": "testuser3@email.com",
+  "password": "motdepasse3"
+}
+
+### Login
+POST http://localhost:3000/user/login
+Content-Type: application/json
+
+{
+  "username": "zizozo",
+  "email": "zizozo@email.fr",
+  "password": "test"
+}
+
+### Create pokemon
+POST http://localhost:3000/pokemon
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo3LCJpYXQiOjE3NTEyOTM2MjYsImV4cCI6MTc1MTI5NTQyNn0.jXwJDWO7j4GH7EjdKJkSQpyEWjqRRhKwIwdiGnWzmKw
+
+{
+  "name": "Zigoto",
+  "hp": 38,
+  "atk": 67,
+  "def": 49,
+  "atk_spe": 78,
+  "def_spe": 78,
+  "speed": 38
+}
+
+### Update pokemon
+PATCH http://localhost:3000/pokemon/1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo3LCJpYXQiOjE3NTEyOTM2MjYsImV4cCI6MTc1MTI5NTQyNn0.jXwJDWO7j4GH7EjdKJkSQpyEWjqRRhKwIwdiGnWzmKw
+
+{
+  "name": "Bulbizarre",
+  "hp": 45,
+  "atk": 49,
+  "def": 49,
+  "atk_spe": 65,
+  "def_spe": 65,
+  "speed": 45
+}
+
+### Delete pokemon
+DELETE http://localhost:3000/pokemon/1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo3LCJpYXQiOjE3NTEyOTM2MjYsImV4cCI6MTc1MTI5NTQyNn0.jXwJDWO7j4GH7EjdKJkSQpyEWjqRRhKwIwdiGnWzmKw

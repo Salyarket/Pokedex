@@ -1,0 +1,13 @@
+// dotenv est bien installé, mais Sequelize CLI ne charge pas automatiquement le fichier .env lors de l’exécution des commandes CLI.
+// Pour corriger ce problème, je force le chargement de .env en créant un fichier .sequelizerc à la racine de mon dossier api.
+
+require("dotenv").config();
+
+const path = require("path");
+
+module.exports = {
+  config: path.resolve("config", "config.json"),
+  "models-path": path.resolve("models"),
+  "seeders-path": path.resolve("seeders"),
+  "migrations-path": path.resolve("migrations"),
+};
